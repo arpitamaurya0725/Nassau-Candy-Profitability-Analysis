@@ -141,3 +141,21 @@ This project demonstrates practical data analytics skills, including data prepar
 **Author:** Arpita Maurya
 
 **GitHub:** [Nassau Candy Profitability Analysis](https://github.com/arpitamaurya893-coder/Nassau-Candy-Profitability-Analysis)
+
+
+## Dashboard Preview
+
+### 1. Business Performance Overview
+![Business Overview](screenshots/01_business_overview.png)
+
+### 2. Sales & Profitability Trends
+![Sales and Profitability](screenshots/02_sales_profitability.png)
+
+### 3. Product-wise Profitability
+![Product Profitability](screenshots/03_product_profitability.png)
+
+### 4. Gross Margin Distribution
+![Gross Margin](screenshots/04_margin_distribution.png)
+
+### 5. Regional & Shipping Analysis
+![Regional and Shipping](screenshots/05_regional_shipping.png)
