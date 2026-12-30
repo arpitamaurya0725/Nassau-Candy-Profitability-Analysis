@@ -1,0 +1,13 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Exclude only assignment PDF
+*.pdf
+
+# Local secrets and temporary files
+.env
+.env.*
+*.log
